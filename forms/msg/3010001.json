@@ -14,7 +14,7 @@
         {
           "id": 974166537,
           "type": 10,
-          "content": "3010001/3010002/3010003\nT10K Cerberus formations (Round 352)\nPhase 1: 80–81M\nPhase 2: 51–52M\nPhase 3: ?–?M"
+          "content": "3010001/3010002/3010003\nT10K Cerberus formations\nPhase 1: 80–81M\nPhase 2: 51–52M\nPhase 3: 31–32M"
         },
         {
           "id": 34123583,
@@ -65,9 +65,33 @@
           ]
         },
         {
+          "id": 399560081,
+          "type": 12,
+          "items": [
+            {
+              "media": {
+                "url": "https://aow.kitsune21.com/forms/ss/8d158tz6g.png"
+              },
+              "description": ""
+            },
+            {
+              "media": {
+                "url": "https://aow.kitsune21.com/forms/ss/8d158tz6g-1.png"
+              },
+              "description": ""
+            },
+            {
+              "media": {
+                "url": "https://aow.kitsune21.com/forms/ss/8d158tz6g-2.png"
+              },
+              "description": ""
+            }
+          ]
+        },
+        {
           "id": 100559588,
           "type": 10,
-          "content": "**`    SB  FA  TW  RMG  Nun  HS  Necro`**\n**`P1`**`  21  11   5   4    3    3    2`\n**`P2`**`  19   9   5   4    6    3    2`\n**`P3`**"
+          "content": "**`    SB  FA  TW  RMG  Nun  HS  Necro`**\n**`P1`**`  21  11   5   4    3    3    2`\n**`P2`**`  19   9   5   4    6    3    2`\n**`P3`**`  18   9   6   4    6    2    3`"
         },
         {
           "id": 646998602,
