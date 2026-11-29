@@ -41,9 +41,57 @@
           ]
         },
         {
+          "id": 23736369,
+          "type": 12,
+          "items": [
+            {
+              "media": {
+                "url": "https://aow.kitsune21.com/forms/ss/8d0ppghec.png"
+              },
+              "description": ""
+            },
+            {
+              "media": {
+                "url": "https://aow.kitsune21.com/forms/ss/8d0ppghec-1.png"
+              },
+              "description": ""
+            },
+            {
+              "media": {
+                "url": "https://aow.kitsune21.com/forms/ss/8d0ppghec-2.png"
+              },
+              "description": ""
+            }
+          ]
+        },
+        {
+          "id": 890504171,
+          "type": 12,
+          "items": [
+            {
+              "media": {
+                "url": "https://aow.kitsune21.com/forms/ss/8d0aq2ewr.png"
+              },
+              "description": ""
+            },
+            {
+              "media": {
+                "url": "https://aow.kitsune21.com/forms/ss/8d0aq2ewr-1.png"
+              },
+              "description": ""
+            },
+            {
+              "media": {
+                "url": "https://aow.kitsune21.com/forms/ss/8d0aq2ewr-2.png"
+              },
+              "description": ""
+            }
+          ]
+        },
+        {
           "id": 100559588,
           "type": 10,
-          "content": "**`    SB  TW  FA  Pelt RMG  Nun  HS  Necro`**\n**`P1`**`  14  10   8   3    5    3    3    2`\n**`P2`**`  12   9   8   5    4    6    3    2`\n**`P3`**-"
+          "content": "**`    SB  TW  FA  Pelt RMG  Nun  HS  Necro`**\n**`P1`**`  14  10   8   3    5    3    3    2`\n**`P2`**`  12   9   8   5    4    6    3    2`\n**`P3`**`  13   9   6   3    4    6    2    2`"
         },
         {
           "id": 646998602,
@@ -54,7 +102,7 @@
         {
           "id": 993389933,
           "type": 10,
-          "content": "<:formation_blue:1569627680259964958> **Formation**\n- [Phase 1](https://aow.kitsune21.com/forms/code/8d1tnu3qi.txt)\n- [Phase 2](https://aow.kitsune21.com/forms/code/8d0ppghec.txt)\n- [Phase 3](https://aow.kitsune21.com/forms/code/)"
+          "content": "<:formation_blue:1569627680259964958> **Formation**\n- [Phase 1](https://aow.kitsune21.com/forms/code/8d1tnu3qi.txt)\n- [Phase 2](https://aow.kitsune21.com/forms/code/8d0ppghec.txt)\n- [Phase 3](https://aow.kitsune21.com/forms/code/8d0aq2ewr.txt)"
         }
       ]
     }
