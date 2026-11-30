@@ -65,6 +65,30 @@
           ]
         },
         {
+          "id": 778157667,
+          "type": 12,
+          "items": [
+            {
+              "media": {
+                "url": "https://aow.kitsune21.com/forms/ss/8d0ihr8xq.png"
+              },
+              "description": ""
+            },
+            {
+              "media": {
+                "url": "https://aow.kitsune21.com/forms/ss/8d0ihr8xq-1.png"
+              },
+              "description": ""
+            },
+            {
+              "media": {
+                "url": "https://aow.kitsune21.com/forms/ss/8d0ihr8xq-2.png"
+              },
+              "description": ""
+            }
+          ]
+        },
+        {
           "id": 100559588,
           "type": 10,
           "content": "```    SB  FA  RMG  Nun  HS  Necro\nP1  22  13    6   3    3    2\nP2  22  12    6   4    3    2\nP3  22  5    11   6    3    2```"
