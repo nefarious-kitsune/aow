@@ -91,7 +91,7 @@
         {
           "id": 100559588,
           "type": 10,
-          "content": "**`    SB  TW  FA  Pelt RMG  Nun  HS  Necro`**\n**`P1`**`  14  10   8   3    5    3    3    2`\n**`P2`**`  12   9   8   5    4    6    3    2`\n**`P3`**`  13   9   6   3    4    6    2    3`"
+          "content": "```    SB  TW  FA  Pel  RMG  Nun  HS  Necro\nP1  14  10   8   3    5    3    3    2\nP2  12   9   8   5    4    6    3    2\nP3  13   9   6   3    4    6    2    3```"
         },
         {
           "id": 646998602,
@@ -102,7 +102,7 @@
         {
           "id": 993389933,
           "type": 10,
-          "content": "<:formation_blue:1569627680259964958> **Formation**\n- [Phase 1](https://aow.kitsune21.com/forms/code/8d1tnu3qi.txt)\n- [Phase 2](https://aow.kitsune21.com/forms/code/8d0ppghec.txt)\n- [Phase 3](https://aow.kitsune21.com/forms/code/8d0aq2ewr.txt)"
+          "content": "<:formation_blue:1569627680259964958> **Formation**\n- Phase 1: [3010010](https://aow.kitsune21.com/forms/code/8d1tnu3qi.txt)\n- Phase 2: [3010011](https://aow.kitsune21.com/forms/code/8d0ppghec.txt)\n- Phase 3: [3010012](https://aow.kitsune21.com/forms/code/8d0aq2ewr.txt)"
         }
       ]
     }
