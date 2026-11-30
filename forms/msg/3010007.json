@@ -14,7 +14,7 @@
         {
           "id": 974166537,
           "type": 10,
-          "content": "3010007/3010008/3010009\nT2500 Cerberus formations (Round 352)\nPhase 1: 184–185M\nPhase 2: 142–143M\nPhase 3: Unknown"
+          "content": "3010007/3010008/3010009\nT2500 Cerberus formations (Round 352)\nPhase 1: 184–185M\nPhase 2: 142–143M\nPhase 3: 70–84M"
         },
         {
           "id": 34123583,
@@ -67,7 +67,7 @@
         {
           "id": 100559588,
           "type": 10,
-          "content": "**`    SB  FA  RMG  Nun  HS  Necro`**\n**`P1`**`  22  13   6    3    3    2`\n**`P2`**`  22  12   6    4    3    2`\n**`P3`**"
+          "content": "```    SB  FA  RMG  Nun  HS  Necro\nP1  22  13    6   3    3    2\nP2  22  12    6   4    3    2\nP3  22  5    11   6    3    2```"
         },
         {
           "id": 646998602,
@@ -78,7 +78,7 @@
         {
           "id": 993389933,
           "type": 10,
-          "content": "<:formation_blue:1569627680259964958> **Formation**\n- [Phase 1](https://aow.kitsune21.com/forms/code/8d1e4gydv.txt)\n- [Phase 2](https://aow.kitsune21.com/forms/code/8d0ihr8x4.txt)\n- [Phase 3](https://aow.kitsune21.com/forms/code/8d0ihr8xq.txt)"
+          "content": "<:formation_blue:1569627680259964958> **Formation**\n- Phase 1: [3010007](https://aow.kitsune21.com/forms/code/8d1e4gydv.txt)\n- Phase 2: [3010008](https://aow.kitsune21.com/forms/code/8d0ihr8x4.txt)\n- Phase 3: [3010009](https://aow.kitsune21.com/forms/code/8d0ihr8xq.txt)"
         }
       ]
     }
