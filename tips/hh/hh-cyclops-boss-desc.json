@@ -1,0 +1,41 @@
+{
+  "content": "",
+  "username": "AntiGPT",
+  "avatar_url": "https://aow.kitsune21.com/assets/antigpt.png",
+  "tts": false,
+  "flags": 32768,
+  "embeds": [],
+  "components": [
+    {
+      "id": 734571938,
+      "type": 17,
+      "accent_color": 16711935,
+      "components": [
+        {
+          "id": 624676826,
+          "type": 9,
+          "components": [
+            {
+              "id": 689888672,
+              "type": 10,
+              "content": "# Cerberus"
+            }
+          ],
+          "accessory": {
+            "id": 168369289,
+            "type": 11,
+            "media": {
+              "url": "https://aow.kitsune21.com/assets/bosses/hh-cy.png"
+            }
+          }
+        },
+        {
+          "id": 376645228,
+          "type": 10,
+          "content": "### Berserk State\nWhenever the giant receives a certain amount of damage, it will become violent. While increasing its attack speed, it will also exposes its weakness and receive more damage.\n\n### Home Advantage\nThe ancient monster fights on his home court, his own damage increases over time, and real damage received is reduced\n\n### King of Melee\nCyclops reduces any form of melee damage received by **45%**/60%/75%.\n\n### Chop\nAfter charging up, Cyclops slashes the front unit, causing **2000**/2400/2800 damage and knocking the enemy back.\n\n### Smash\nCyclops spawns barbs to pull the enemy and smashes the ground, causing **1400**/1600/1800 damage.\n\n### Catapult\nCyclops lifts the boulder and throws it into the distance, causing **3000**/4000/5000 damage to enemies within the range."
+        }
+      ]
+    }
+  ],
+  "actions": {}
+}

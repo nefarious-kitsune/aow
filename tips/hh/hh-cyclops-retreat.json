@@ -1,0 +1,34 @@
+{
+  "content": "",
+  "username": "AntiGPT",
+  "avatar_url": "https://aow.kitsune21.com/assets/antigpt.png",
+  "tts": false,
+  "flags": 32768,
+  "embeds": [],
+  "components": [
+    {
+      "id": 529160179,
+      "type": 17,
+      "accent_color": 16711935,
+      "components": [
+        {
+          "id": 719001286,
+          "type": 10,
+          "content": "## Retreat Timing\n- If you use **Jinn**, follow retreat timing __A__ when Jinn is in the back and switch to __B__ if Jinn slipped through and died.\n- If you use **Sylvax**, follow retreat timing __B__.\n"
+        },
+        {
+          "id": 81558265,
+          "type": 14,
+          "divider": false,
+          "spacing": 1
+        },
+        {
+          "id": 485800499,
+          "type": 10,
+          "content": "**`  A      B`**\n`04:52  04:47`\n`04:33  04:32`\n**`04:16  04:16`**\n`03:55  03:51`\n**`03:35  03:35`**\n`03:14  03:10`\n**`02:54  02:54`**\n`02:33  02:29`\n**`02:13  02:13`**\n`01:52  01:47`\n**`01:31  01:32`**\n`01:11  01:06`\n**`00:51  00:51`**\n`00:31  00:25`\n~~`00:09  00:09`~~"
+        }
+      ]
+    }
+  ],
+  "actions": {}
+}
