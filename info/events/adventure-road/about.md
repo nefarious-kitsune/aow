@@ -22,14 +22,14 @@ Reach any one of the conditions, you can challenge the next level.
 
 `       ``  Enemy ``  Enemy `
 `EXP    ``   Hero ``  Troop `` Reward`
-`Lv. 20 `` Lv.  6 `` Lv.  4 `[` Tier-1`](https://aow.kitsune21.com/tips/adventure-road-tier-1-rewards.txt)
+`Lv. 20 `` Lv.  6 `` Lv.  4 `[` Tier-1`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-1.txt)
 `Lv. 30 `` Lv.  6 `` Lv.  4 `` Tier-1`
 `Lv. 40 ``        ``        ``       `
-`Lv. 50 `` Lv. 11 `` Lv.  6 `[` Tier-2`](https://aow.kitsune21.com/tips/adventure-road-tier-2-rewards.txt)
+`Lv. 50 `` Lv. 11 `` Lv.  6 `[` Tier-2`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-2.txt)
 `Lv. 60 `` Lv. 11 `` Lv.  6 `` Tier-2`
-`Lv. 68 `` Lv. 15 `` Lv.  8 `` Tier-3` (3400 gem)
+`Lv. 68 `` Lv. 15 `` Lv.  8 `[` Tier-3`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-3.txt)
 `Lv. 70 ``        ``        ``       `
-`Lv. 80 `` Lv. 15 `` Lv.  8 `[` Tier-4`](https://aow.kitsune21.com/tips/adventure-road-tier-3-rewards.txt)
+`Lv. 80 `` Lv. 15 `` Lv.  8 `[` Tier-4`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-4.txt)
 `Lv. 90 `` Lv. 17 `` Lv. 10 `` Tier-4`
 
 ## Chapters
