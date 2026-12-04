@@ -22,17 +22,20 @@ Reach any one of the conditions, you can challenge the next level.
 
 `       ``  Enemy ``  Enemy `
 `EXP    ``   Hero ``  Troop `` Reward`
-`Lv. 20 `` Lv.  6 `` Lv.  4 `[` Tier-1`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-1.txt)
-`Lv. 30 `` Lv.  6 `` Lv.  4 `` Tier-1`
-`Lv. 40 ``        ``        ``       `
-`Lv. 50 `` Lv. 11 `` Lv.  6 `[` Tier-2`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-2.txt)
-`Lv. 60 `` Lv. 11 `` Lv.  6 `` Tier-2`
-`Lv. 68 `` Lv. 15 `` Lv.  8 `[` Tier-3`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-3.txt)
-`Lv. 70 ``        ``        ``       `
-`Lv. 80 `` Lv. 15 `` Lv.  8 `[` Tier-4`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-4.txt)
-`Lv. 90 `` Lv. 17 `` Lv. 10 `` Tier-4`
+`Lv. 20–32 `` Lv.  6 `` Lv.  4 `[` Tier-1`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-1.txt)
+`Lv. 40–   ``        ``        ``       `
+`Lv. 51–60 `` Lv. 11 `` Lv.  6 `[` Tier-2`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-2.txt)
+`Lv. 68–   `` Lv. 15 `` Lv.  8 `[` Tier-3`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-3.txt)
+`Lv. 70–   ``        ``        ``       `
+`Lv. 80–   `` Lv. 15 `` Lv.  8 `[` Tier-4`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-4.txt)
+`Lv. 85–   `` Lv. 17 `` Lv. 10 `` Tier-4`
 
 ## Chapters
-(to be filled later)
+1. Growing Mushroom Challenge: Mushrooms that grant health boosts will appear on the battlefield
+2. Shrinking Mushroom Challenge: Mushrooms that increase critical damage will appear on the battlefield
+3. Pigsy Challenge: Magic items that turn players into "Pigsy" will appear on the battlefield
+4. Teleportation Challenge: Three holes that provide one-way teleportation will appear on the battlefield
+5. Cloning Challenge: Crystals capable of cloning any unit will appear on the battlefield
+6. (to be filled later)
 
 ## Screenshots
