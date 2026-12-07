@@ -20,8 +20,8 @@ Reach any one of the conditions, you can challenge the next level.
 - EXP Lv. 20 is required to unlock the event
 - Players are in different tiers depending on EXP level.
 
-`       ``  Enemy ``  Enemy `
-`EXP    ``   Hero ``  Troop `` Reward`
+`          ``  Enemy ``  Enemy `
+`EXP       ``   Hero ``  Troop `` Reward`
 `Lv. 20–32 `` Lv.  6 `` Lv.  4 `[` Tier-1`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-1.txt)
 `Lv. 40–   ``        ``        ``       `
 `Lv. 51–60 `` Lv. 11 `` Lv.  6 `[` Tier-2`](https://aow.kitsune21.com/info/adventure-road/rewards-tier-2.txt)
@@ -36,6 +36,6 @@ Reach any one of the conditions, you can challenge the next level.
 3. Pigsy Challenge: Magic items that turn players into "Pigsy" will appear on the battlefield
 4. Teleportation Challenge: Three holes that provide one-way teleportation will appear on the battlefield
 5. Cloning Challenge: Crystals capable of cloning any unit will appear on the battlefield
-6. (to be filled later)
+6. Final Challenge: Various magic items will appear on the battlefield
 
 ## Screenshots
