@@ -47,64 +47,51 @@ async function processSources() {
       const fPath = path.join(currDir, fName);
       const fBaseName = fName.slice(0, -'.yaml'.length);
 
-      const source = yaml.load(readTextFile(fPath));
+      const yamlSrc = yaml.load(readTextFile(fPath));
 
-      let formId;
-      if (typeof source.id === 'number') formId = source.id;
-      else formId = parseInt(fBaseName.slice(0, 7));
+      const formationId =
+        (typeof yamlSrc.id === 'number')?
+        yamlSrc.id:
+        parseInt(fBaseName.slice(0, 7));
 
-      let formHash;
-      if (isString(source.hash)) formHash = source.hash;
-      else formHash = getHash(formId);
+      const formationHash =
+        isString(yamlSrc.hash)?
+        yamlSrc.hash:
+        getHash(formationId);
 
-      const data = {
-        id: formId,
-        hash: formHash,
-        // type: '',
+      const formationAlias =
+        isString(yamlSrc.alias)?
+        yamlSrc.alias:
+        undefined;
 
-        // hero: '',
-        // 'hero-position': '',
-        // 'troop-stats': '',
-        // 'counters': '',
-        // 'message-link': '',
-        // 'code': '',
-      };
-
-      let formAlias = null;
-      if (isString(source.alias)) {
-        formAlias = source.alias;
-        data.alias = formAlias;
-      };
-
-      const formCategory = Math.floor(data.id / 10000);
+      const formCategory = Math.floor(formationId/10000);
       const isArenaForm = (formCategory < 300);
-      const isDefenseForm = (isArenaForm && (source.type !== 'attack'));
+      const isDefenseForm = (isArenaForm && (yamlSrc.type !== 'attack'));
       // const isHHFormation = ((formCategory >= 300) && (formCategory < 400));
       // const isIWFormation = ((formCategory >= 400) && (formCategory < 500));
       const is8KFormation = ((formCategory >= 800) && (formCategory < 900));
 
+      let formationType = undefined;
       if (isArenaForm) {
-        data.type = isDefenseForm?'defense':'attack';
+        formationType = isDefenseForm?'defense':'attack';
       }
 
-      data.hero = '';
-      data['hero-position'] = '';
-      data['troop-stats'] = '';
+      let formationHero = '';
+      let formationHeroPosition = '';
+      let formationTroopSats = '';
+      let formationCode = '';
 
-      let formCounters = '';
-      if (isString(source.counters)) {
-        formCounters = source.counters.trim();
-        data.counters = formCounters;
-      }
-
-      data['message-link'] =
-        isString(source['message-link'])?
-        source['message-link']:
+      const formCounters =
+        isString(yamlSrc.counters)?
+        yamlSrc.counters.trim():
         '';
 
-      data.code = '';
+      const dcMessageLink =
+        isString(yamlSrc['message-link'])?
+        yamlSrc['message-link']:
+        '';
 
-      const {troopLayout, heroLayout} = JSON.parse(atob(source.code));
+      const {troopLayout, heroLayout} = JSON.parse(atob(yamlSrc.code));
       const sanitizedFormation = {
         GameMode: 0,
         troopLayout: {},
@@ -133,7 +120,7 @@ async function processSources() {
         }
       }
 
-      data['troop-stats'] = TroopsData
+      formationTroopSats = TroopsData
         .filter((troop)=>(troop.count>0))
         .sort((a, b) => b.count - a.count)
         .map((troop) => troop.count + ' ' + troop.abbr)
@@ -148,46 +135,40 @@ async function processSources() {
         }
         if (symmetry < 21) {
           if (symmetry < 5) {
-            data['troop-stats'] =
-              `(Asymmetric) ${data['troop-stats']}`;
+            formationTroopSats = `(Asymmetric) ${formationTroopSats}`;
           } else {
             symmetry = Math.round(100 * (21 - symmetry) / 21);
-            data['troop-stats'] =
-              `(${symmetry}% asymmetric) ${data['troop-stats']}`;
+            formationTroopSats =
+              `(${symmetry}% asymmetric) ${formationTroopSats}`;
           }
         }
       }
 
       let heroId = 0;
-      let heroPos = '';
-      let heroName = '';
       if (typeof heroLayout['0'] === 'number') { // Back
         heroId = getUnitId(heroLayout['0']);
         sanitizedFormation.heroLayout['0'] = heroId;
-        heroPos = 'B';
+        formationHeroPosition = 'B';
       } else if (typeof heroLayout['1'] === 'number') { // Left
         heroId = getUnitId(heroLayout['1']);
         sanitizedFormation.heroLayout['1'] = heroId;
-        heroPos = 'L'; // Left
+        formationHeroPosition = 'L'; // Left
       } else if (typeof heroLayout['2'] === 'number') { // Right
         heroId = getUnitId(heroLayout['2']);
         sanitizedFormation.heroLayout['2'] = heroId;
-        heroPos = 'R'; // Right
+        formationHeroPosition = 'R'; // Right
       }
 
       if (heroId !== 0) {
         const hero = HeroData.find((h) => h.id === heroId);
-        heroName = hero?hero.name:`Hero ${heroId}`;
+        formationHero = hero?hero.name:`Hero ${heroId}`;
       }
 
-      data.hero = heroName;
-      data['hero-position'] = heroPos;
-
-      data.code = btoa(JSON.stringify(sanitizedFormation));
+      formationCode = btoa(JSON.stringify(sanitizedFormation));
 
       fs.writeFileSync(
-        path.join(currDir, '../code', `${formHash}.txt`),
-        data.code
+        path.join(currDir, '../code', `${formationHash}.txt`),
+        formationCode
       );
 
       let messageTemplate = '';
@@ -200,22 +181,38 @@ async function processSources() {
       };
 
       const msg = messageTemplate
-        .replaceAll('{{TROOP STATS}}', data['troop-stats'])
-        .replaceAll('{{HERO NAME}}', `${heroName} (${heroPos})`)
-        .replaceAll('{{FORM ID}}', formId)
-        .replaceAll('{{FORM ALIAS}}', (formAlias)?` (${formAlias})`:'')
-        .replaceAll('{{HASH}}', formHash)
+        .replaceAll('{{TROOP STATS}}', formationTroopSats)
+        .replaceAll(
+          '{{HERO NAME}}',
+          `${formationHero} (${formationHeroPosition})`
+        )
+        .replaceAll('{{FORM ID}}', formationId)
+        .replaceAll(
+          '{{FORM ALIAS}}',
+          (formationAlias)?` (${formationAlias})`:''
+        )
+        .replaceAll('{{HASH}}', formationHash)
         .replaceAll('{{COUNTERS}}', formCounters.replaceAll('\n', '\\n'),
         );
 
       fs.writeFileSync(
-        path.join(currDir, '../msg', `${data.id}.json`),
+        path.join(currDir, '../msg', `${formationId}.json`),
         msg
       );
 
       fs.writeFileSync(
-        path.join(currDir, '../msg', `${data.id}.yaml`),
-        yaml.dump(data),
+        path.join(currDir, '../msg', `${formationId}.yaml`),
+        yaml.dump({
+          id: formationId,
+          hash: formationHash,
+          type: formationType,
+          hero: formationHero,
+          'hero-position': formationHeroPosition,
+          'troop-stats': formationTroopSats,
+          'counters': formCounters,
+          'message-link': dcMessageLink,
+          code: formationCode,
+        }),
       );
 
       fs.renameSync(fPath, path.join(currDir, 'form-archived', fName));
