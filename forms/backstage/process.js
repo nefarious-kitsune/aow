@@ -64,12 +64,12 @@ async function processSources() {
         yamlSrc.alias:
         undefined;
 
-      const formCategory = Math.floor(formationId/10000);
-      const isArenaForm = (formCategory < 300);
+      const category = Math.floor(formationId/10000);
+      const isArenaForm = (category < 300);
       const isDefenseForm = (isArenaForm && (yamlSrc.type !== 'attack'));
       // const isHHFormation = ((formCategory >= 300) && (formCategory < 400));
       // const isIWFormation = ((formCategory >= 400) && (formCategory < 500));
-      const is8KFormation = ((formCategory >= 800) && (formCategory < 900));
+      const is8KFormation = ((category >= 800) && (category < 900));
 
       let formationType = undefined;
       if (isArenaForm) {
@@ -172,8 +172,8 @@ async function processSources() {
       );
 
       let messageTemplate = '';
-      if (templates[formCategory.toString()]) {
-        messageTemplate = templates[formCategory.toString()];
+      if (templates[category.toString()]) {
+        messageTemplate = templates[category.toString()];
       } else if (isDefenseForm) {
         messageTemplate = templates.defense;
       } else {
