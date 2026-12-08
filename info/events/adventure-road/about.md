@@ -1,5 +1,7 @@
 # Adventure Road
-Adventure Road is a game mode in year-end special events in 2025 and 2026.
+Adventure Road was a game mode featured in
+- 6th Anniversary Event (2025-12-22 ~ 2026-01-18)
+- Black Friday Event (2026-11-23 ~ 2026-12-13)
 
 ## Event Rules
 Welcome to the Adventure Road, a place filled with bizarre wonders. Here, you might find magic that turns you into a Pigsy, mushrooms that make you grow or shrink, and crystals that create perfect clones. Stay alert, Commanders! Let's set out to discover the hidden treasures!.
