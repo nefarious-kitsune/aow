@@ -1,0 +1,41 @@
+{
+  "content": "",
+  "username": "AntiGPT",
+  "avatar_url": "https://aow.kitsune21.com/assets/antigpt.png",
+  "tts": false,
+  "flags": 32768,
+  "embeds": [],
+  "components": [
+    {
+      "id": 734571938,
+      "type": 17,
+      "accent_color": 16711935,
+      "components": [
+        {
+          "id": 624676826,
+          "type": 9,
+          "components": [
+            {
+              "id": 689888672,
+              "type": 10,
+              "content": "# Ice Dragon"
+            }
+          ],
+          "accessory": {
+            "id": 168369289,
+            "type": 11,
+            "media": {
+              "url": "https://aow.kitsune21.com/assets/bosses/hh-id.png"
+            }
+          }
+        },
+        {
+          "id": 376645228,
+          "type": 10,
+          "content": "### Berserk State\nWhenever the giant receives a certain amount of damage, it will become violent. While increasing its attack speed, it will also exposes its weakness and receive more damage.\n\n### Lands of Ice and Snow\nUnder the shelter of the blizzard, the ice dragon has **75%** damage immunity, but at the same time, the ice dragon has an Achilles heel, when the control time applied to the ice dragon is accumulated to **350** seconds, the ice dragon will enter a weakened state. In the weakened state, the damage to the ice dragon will be greatly increased. Each weakened state lasts for **5** seconds. The control duration caused by freezing has no effect on the ice dragon.\n\n### Blizzard Wind\nAt the beginning of the game, the ice dragon summoned the blizzard, which blew from behind the ice dragon to the enemy. Enemies in the Blizzard will lose every **0** seconds 0% maximum health and reduce **10%** attack speed, movement speed and **10%** double damage, long-range enemy reduced by **30%** double injuries\n\n### Ice Shock\nThe ice dragon erupts a large amount of cold energy. The fierce cold energy will repel the surrounding enemies, cause **2500**/2800/3000 damage and reduce the enemy **10%** attack speed and movement speed for **5** seconds.\n\n### Frost Breath\nThe ice dragon spits out cold air, causing **1600**/1800/2000 to all enemies and reducing the enemy's **10%** attack speed and movement speed for **5** seconds.\n\n### Freezing Burst\nThe ice dragon spits out frozen light and causes **800**/900/1000 damage to the enemy on the line every second for 2 seconds. While damaging the enemy, the frozen light will guide the power of ice. When the frozen light is about to end, the guidance of the power of ice will be completed. Taking the frozen light as the center, it will spread around to produce a large-scale ice explosion, causing **1000**/2000/2500 to the whole field. All damage from freeze blast will be reduced to the enemy 20% attack speed and movement speed for **5** seconds."
+        }
+      ]
+    }
+  ],
+  "actions": {}
+}
