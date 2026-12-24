@@ -1170,7 +1170,7 @@ export const HeroData = [
   },
   {
     id  : 156,
-    name: 'Hero 156',
+    name: 'Goliath',
   },
   {
     id  : 157,
