@@ -41,7 +41,6 @@ Reach any one of the conditions, you can challenge the next level.
 6. Final Challenge: Various magic items will appear on the battlefield
 
 ## Screenshots
-
 - [Event portal](https://aow.kitsune21.com/info/events/adventure-road/screenshot-1.png)
 - [Map UI](https://aow.kitsune21.com/info/events/adventure-road/screenshot-2.png)
 - [Rewards UI](https://aow.kitsune21.com/info/events/adventure-road/screenshot-3.png)
